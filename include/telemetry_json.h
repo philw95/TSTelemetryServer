@@ -24,6 +24,24 @@ If not, see <https://www.gnu.org/licenses/>.
 #include "telemetry.h"
 #include <nlohmann/json.hpp>
 
+/* Serializer for the generic attribute variant */
+namespace nlohmann {
+template <>
+struct adl_serializer<GAMEPLAY_ATTR_VARIANT> {
+    static void to_json(json& j, const GAMEPLAY_ATTR_VARIANT& value) {
+        std::visit([&j](auto&& v) { j = v; }, value);
+    }
+    static void from_json(const json& j, GAMEPLAY_ATTR_VARIANT& value) {
+        if (j.is_boolean()) value = j.get<bool>();
+        else if (j.is_number_unsigned()) value = j.get<scs_u64_t>();
+        else if (j.is_number_integer()) value = j.get<scs_s64_t>();
+        else if (j.is_number_float()) value = j.get<scs_double_t>();
+        else if (j.is_string()) value = j.get<std::string>();
+        else value = std::string();
+    }
+};
+}
+
 
 /* Common types */
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryVec3D,x,y,z)
@@ -110,8 +128,9 @@ NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryJob,cargo,cargoId,cargoUnitCount,
 
 /* Frame and gameplay events */
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryFrame,gameTime,localScale,
-                                   multiplayerTimeOffset,restStop,paused,truck,
-                                   trailer,job)
+                                   multiplayerTimeOffset,restStop,
+                                   mandatoryBreak,paused,truck,
+                                   trailer,job,configs,extra)
 
 /* Gameplay events are ugly */
 void to_json(nlohmann::json& j, const TelemetryGameplayEvent& gameplayEvent){

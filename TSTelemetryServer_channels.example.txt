@@ -1,0 +1,19 @@
+# Extra telemetry channels for TSTelemetryServer
+#
+# Rename this file to TSTelemetryServer_channels.txt and put it next to the
+# plugin library (bin/win_x64/plugins/ or bin/linux_x64/plugins/).
+#
+# One channel per line:   name            or   name index
+# The value type is detected automatically. Values appear in every frame
+# under "extra", e.g. "extra": {"truck.wipers": true}.
+#
+# The game log (game.log.txt) shows for every line whether the channel exists:
+#   TSTelemetryServer: extra channel 'xyz' registered as bool
+#   TSTelemetryServer: extra channel 'xyz' not found
+#
+# tools/find_channel_names.sh creates a list of candidate names from the game
+# executable, e.g. to discover undocumented bus channels (doors, stops, ...).
+
+# Examples (documented channels that are already part of the normal frame):
+# truck.wipers
+# truck.wheel.rotation 0

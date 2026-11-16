@@ -1,41 +1,104 @@
-# TSTelemetryServer
+# TSTelemetryServer Plus
 
-This is a plugin for the games *Euro Truck Simulator 2* and *American Truck Simulator* which provides a TCP server on port **3101** and sends telemetry data in JSON to every client.
+Erweiterte Fassung von [TSTelemetryServer](https://github.com/OrkenWhite/TSTelemetryServer) (OrkenWhite):
+ein Telemetrie-Plugin für *Euro Truck Simulator 2* und *American Truck Simulator*, das auf
+TCP-Port **3101** einen Server startet und die Telemetrie als JSON an alle Clients sendet.
 
-This plugin works under the **native Linux** builds of the game, **Proton/Wine** and **Windows** as well (macOS unknown).
+Läuft mit der **nativen Linux-Version**, unter **Proton/Wine** und unter **Windows**.
 
-**This plugin is intended for application developers only!**
+## Download
 
-## Usage
+Fertige Dateien gibt es unter **Releases**:
 
-Put the so/dll file in the bin/*platform*_*arch*/plugins directory of the game. The plugin automatically starts the TCP server on port 3101.
+| Datei | Für |
+|---|---|
+| `libTSTelemetryServer.dll` | Windows und Proton |
+| `libTSTelemetryServer.so` | native Linux-Version |
+| `TSTelemetryServer_channels.example.txt` | optionale Zusatzkanäle |
 
-**The plugin only works with ETS2/ATS 1.46 or newer!**
+Die DLL ist statisch gelinkt und braucht unter Proton **keine** zusätzlichen MinGW-DLLs
+(`libstdc++-6.dll` usw.). Der Build prüft das automatisch.
 
-An example telemetry frame can be found in the *example_frame.json* file, you can also consult the *include/telemetry_\** header files for the structure of the JSON output.
+## Installation
 
-Detailed documentation may come later.
+1. Datei in den Plugin-Ordner des Spiels legen (Ordner `plugins` ggf. anlegen):
+   - Windows/Proton: `<Spielordner>/bin/win_x64/plugins/`
+   - native Linux-Version: `<Spielordner>/bin/linux_x64/plugins/`
+2. Spiel starten und die Abfrage zu den SDK-Funktionen bestätigen.
+3. Test: `python3 -c 'import socket; s=socket.create_connection(("127.0.0.1",3101)); print(s.recv(2000).decode())'`
 
-## Build
+Wer vorher die MinGW-DLLs (`libstdc++-6.dll`, `libwinpthread-1.dll`, `libgcc_s_seh-1.dll`)
+neben die `eurotrucks2.exe` kopiert hat, kann sie mit dieser DLL wieder entfernen.
 
-**Remember to recursively clone this repository to get all dependencies!**
+## Neu gegenüber dem Original
 
-The build process has been tested with GCC, Clang and MSVC(under Wine on Linux), the results with other compilers are not known.
+- **SCS SDK 1.16** (ETS2 Telemetrie 1.21 / ATS 1.08, Spielversion 1.61)
+- **`mandatoryBreak`**: Zeit bis zur nächsten Pflichtpause in Spielminuten (neuer SDK-Kanal)
+- **`configs`**: alle Konfigurationen ohne eigene Struktur, mit allen Attributen, z. B.
+  - `configs.car_job`: Fahrzeugüberführungen (Ziel, Firma, Einnahme, Kundenwünsche, …)
+  - `configs.bus_job`: Bus-Aufträge der Coaches-Erweiterung. SCS hat die Attribute noch
+    nicht dokumentiert; sie erscheinen hier ungefiltert, sobald das Spiel sie liefert.
+  - Leere Konfiguration (Auftrag beendet) entfernt den Eintrag wieder.
+- **`extra`**: frei wählbare Zusatzkanäle aus `TSTelemetryServer_channels.txt`
+  (siehe unten), z. B. um undokumentierte Bus-Kanäle zu testen
+- **Gameplay-Events** übertragen jetzt auch Vektor-Attribute; neue Events wie
+  `car_job.delivered` (mit `vehicle.damage`) und alle Bus-Events kommen ungefiltert an
+- **Fehlerbehebungen**
+  - MinGW-Build: doppelte Definition von `ssize_t`
+  - Anhänger-Kanalnamen zeigten bei der Registrierung auf bereits freigegebenen Speicher
+- **nlohmann/json** wird beim Build automatisch geladen, kein Submodul nötig
+- **GitHub Actions** bauen DLL und .so bei jedem Push und veröffentlichen sie bei Tags `v*`
 
-### Linux/macOS/MinGW
+## Zusatzkanäle und Bus-Daten finden
+
+Das SDK 1.16 kündigt Bus-Kanäle an, dokumentiert sie aber nicht. Einen Kanal für den
+Türstatus gibt es in den Headern nicht. Ob das Spiel einen anbietet, lässt sich so prüfen:
+
+```bash
+tools/find_channel_names.sh ".../Euro Truck Simulator 2/bin/win_x64/eurotrucks2.exe" \
+    > TSTelemetryServer_channels.txt
 ```
-mkdir build
-cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make -j8
+
+Die Datei neben die DLL legen und das Spiel starten. In `game.log.txt` steht dann für
+jeden Namen `registered as <Typ>` (Kanal existiert) oder `not found`. Gefundene Kanäle
+erscheinen in jedem Frame unter `extra`. Nicht gefundene Zeilen kann man löschen.
+
+## Selbst bauen
+
+### Windows-DLL unter Linux (MinGW)
+
+```bash
+cmake -B build-win -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64-x86_64.cmake -DCMAKE_BUILD_TYPE=Release
+cmake --build build-win -j
 ```
 
-## License
+Arch/CachyOS: `sudo pacman -S mingw-w64-gcc cmake`
 
-This library is available under the GNU Lesser General Public License, version 3. See the *COPYING* and *COPYING.LESSER* files for details.
+### Linux
 
-## Third-party libraries
+```bash
+cmake -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j
+```
 
-The plugin uses SCS Software's telemetry SDK, which is available under the MIT License (see *include/scs_sdk/LICENSE*).
+### Release veröffentlichen
 
-The plugin uses Niels Lohmann's [json library](https://github.com/nlohmann/json), available under the MIT license.
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+GitHub Actions baut dann beide Dateien und hängt sie an ein neues Release.
+
+## JSON-Ausgabe
+
+Jede Nachricht hat die Form `{"payloadType": "frame" | "gameplayEvent", "payload": {...}}`.
+Ein Beispiel-Frame steht in `example_frame.json`, die Struktur in `include/telemetry_*.h`.
+
+## Lizenz
+
+LGPL-3.0 wie das Original, siehe `COPYING` und `COPYING.LESSER`.
+Die Änderungen gegenüber dem Original sind in der Git-Historie nachvollziehbar.
+
+Das SCS Telemetry SDK steht unter der MIT-Lizenz (`include/scs_sdk/LICENSE`),
+nlohmann/json ebenfalls unter MIT.

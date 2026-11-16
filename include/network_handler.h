@@ -31,7 +31,10 @@ If not, see <https://www.gnu.org/licenses/>.
 #include <winsock2.h>
 #include <ws2tcpip.h>
 #define CLOSE_SOCKET closesocket
+/* MinGW already provides ssize_t, only MSVC needs it */
+#ifdef _MSC_VER
 typedef long ssize_t;
+#endif
 #else
 #include <unistd.h>
 #include <sys/socket.h>

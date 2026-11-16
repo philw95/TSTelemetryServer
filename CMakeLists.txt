@@ -27,7 +27,17 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 set(JSON_BuildTests OFF CACHE INTERNAL "")
 
-add_subdirectory(json)
+# nlohmann/json: use a local checkout in ./json if present, otherwise download it
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/json/CMakeLists.txt")
+    add_subdirectory(json)
+else()
+    include(FetchContent)
+    FetchContent_Declare(json
+        GIT_REPOSITORY https://github.com/nlohmann/json.git
+        GIT_TAG v3.11.3
+        GIT_SHALLOW TRUE)
+    FetchContent_MakeAvailable(json)
+endif()
 
 add_library(TSTelemetryServer SHARED 
     src/json_telemetry_serializer.cpp  
@@ -84,4 +94,8 @@ elseif(CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
 endif()
 
 target_link_libraries(TSTelemetryServer PRIVATE nlohmann_json::nlohmann_json)
+if(UNIX)
+    # dladdr() for locating TSTelemetryServer_channels.txt
+    target_link_libraries(TSTelemetryServer PRIVATE ${CMAKE_DL_LIBS})
+endif()
 target_include_directories(TSTelemetryServer PRIVATE include)

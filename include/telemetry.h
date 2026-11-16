@@ -26,6 +26,7 @@ If not, see <https://www.gnu.org/licenses/>.
 #include "telemetry_truck.h"
 #include "telemetry_job.h"
 #include <unordered_map>
+#include <map>
 #include <string>
 #include <variant>
 
@@ -33,15 +34,27 @@ If not, see <https://www.gnu.org/licenses/>.
 
 #define GAMEPLAY_ATTR_VARIANT std::variant<std::string,scs_float_t,scs_double_t,scs_s32_t,scs_s64_t,scs_u32_t,scs_u64_t,bool>
 
+/* Generic attribute storage, used for configurations without a dedicated
+   structure (e.g. bus_job, car_job) and for extra channels */
+typedef std::map<std::string, GAMEPLAY_ATTR_VARIANT> TelemetryAttributeMap;
+
 struct TelemetryFrame{
         scs_u32_t gameTime = scs_u32_t(0);
         scs_double_t localScale = scs_double_t(0.0);
         scs_s32_t multiplayerTimeOffset = scs_s32_t(0);
         scs_s32_t restStop = scs_s32_t(0);
+        /* SDK 1.16: time until the next mandatory break in in-game minutes (ETS2 1.60+/ATS) */
+        scs_s32_t mandatoryBreak = scs_s32_t(0);
         bool paused = true;
         TelemetryTruck truck = {};
         TelemetryTrailer trailer[MAX_TRAILERS] = {};
         TelemetryJob job = {};
+        /* All configurations not handled above, keyed by configuration id
+           (e.g. "bus_job", "car_job"). Attribute names with an index are
+           stored as "name[index]". */
+        std::map<std::string, TelemetryAttributeMap> configs = {};
+        /* Channels registered through TSTelemetryServer_channels.txt */
+        TelemetryAttributeMap extra = {};
 };
 struct TelemetryGameplayEvent{
         std::string eventType;

@@ -1,0 +1,87 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    name: Windows DLL (Windows + Proton)
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Install MinGW toolchain
+        run: pacman -Syu --noconfirm --needed git cmake make mingw-w64-gcc binutils
+
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: cmake -B build-win -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64-x86_64.cmake -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build-win -j"$(nproc)"
+
+      - name: Check DLL (no MinGW runtime dependencies, SDK entry points exported)
+        run: |
+          dll=build-win/libTSTelemetryServer.dll
+          x86_64-w64-mingw32-objdump -p "$dll" > objdump.txt
+          grep "DLL Name" objdump.txt
+          if grep -iE "DLL Name: (libstdc\+\+|libgcc|libwinpthread)" objdump.txt; then
+            echo "::error::The DLL depends on MinGW runtime DLLs that are missing under Proton"
+            exit 1
+          fi
+          grep -q "scs_telemetry_init" objdump.txt || { echo "::error::scs_telemetry_init is not exported"; exit 1; }
+          grep -q "scs_telemetry_shutdown" objdump.txt || { echo "::error::scs_telemetry_shutdown is not exported"; exit 1; }
+
+      - name: Package
+        run: |
+          mkdir -p dist
+          cp build-win/libTSTelemetryServer.dll dist/
+          cp TSTelemetryServer_channels.example.txt dist/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TSTelemetryServer-windows-x64
+          path: dist/*
+
+  linux:
+    name: Linux library (native Linux game)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build -j"$(nproc)"
+
+      - name: Check exports
+        run: nm -D --defined-only build/libTSTelemetryServer.so | grep -E "scs_telemetry_(init|shutdown)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TSTelemetryServer-linux-x64
+          path: build/libTSTelemetryServer.so
+
+  release:
+    name: Publish release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows, linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/*
+          generate_release_notes: true
