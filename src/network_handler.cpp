@@ -23,6 +23,8 @@ If not, see <https://www.gnu.org/licenses/>.
 #include <stdexcept>
 #include <string.h>
 #include <algorithm>
+#include <chrono>
+#include <thread>
 
 
 /*
@@ -45,7 +47,8 @@ NetworkHandler::NetworkHandler(EventQueue* eventQueue){
     m_send_timeout.tv_usec = 0;
     m_send_timeout.tv_sec = TIMEOUT_SEND_SEC;
     m_select_timeout.tv_sec = 0;
-    m_select_timeout.tv_usec = 0;
+    /* 5 ms instead of 0: the original busy-looped and kept one CPU core at 100 % */
+    m_select_timeout.tv_usec = 5000;
     address.sin_family = AF_INET;
     address.sin_port = htons(m_port);
     address.sin_addr.s_addr = INADDR_ANY;
@@ -111,11 +114,14 @@ void NetworkHandler::newConnection(){
     SOCKET newSocket = accept(m_topSocket,
                               reinterpret_cast<struct sockaddr*>(&incoming),
                               &addrlen);
+    if(newSocket == INVALID_SOCKET){
+        return;
+    }
     if(m_subscribers.size() > MAX_CLIENTS){
         CLOSE_SOCKET(newSocket);
         return;
     }
-    if(newSocket > 0){
+    {
         int lastError = setsockopt(newSocket,SOL_SOCKET,SO_SNDTIMEO,
                                    reinterpret_cast<char*>(&m_send_timeout),
                                    sizeof(m_send_timeout));
@@ -134,12 +140,12 @@ void NetworkHandler::checkDeadConnections(){
     std::vector<SOCKET> deadSockets;
     for(SOCKET s : m_subscribers){
         if(FD_ISSET(s,&m_subscriberSet)){
-            char* buffer = (char*) malloc(16);
-            if(recv(s,buffer,8,0) == 0){
+            char buffer[16];
+            /* 0 = closed by the client, < 0 = connection error */
+            if(recv(s,buffer,8,0) <= 0){
                 CLOSE_SOCKET(s);
                 deadSockets.push_back(s);
             }
-            free(buffer);
         }
     }
     for(SOCKET s : deadSockets){
@@ -175,12 +181,16 @@ void NetworkHandler::checkQueue(){
 void NetworkHandler::EventLoop(std::stop_token stopToken){
     while(!stopToken.stop_requested()){
         fdReset();
-        int lastError = select(m_maxSocket+1,&m_subscriberSet,NULL,NULL,&m_select_timeout);
+        /* select() may modify the timeout on Linux, always pass a fresh copy */
+        struct timeval timeout = m_select_timeout;
+        int lastError = select(m_maxSocket+1,&m_subscriberSet,NULL,NULL,&timeout);
         /*
-         * This is present mostly for debugging purposes
+         * An exception here would terminate the whole game (uncaught in a thread),
+         * e.g. while sockets are being closed during shutdown. Wait and retry instead.
          */
         if(lastError < 0){
-            throw std::runtime_error("Error during select in the network code!");
+            std::this_thread::sleep_for(std::chrono::milliseconds(100));
+            continue;
         }
         if(FD_ISSET(m_topSocket,&m_subscriberSet)){
             newConnection();
@@ -203,10 +213,12 @@ void NetworkHandler::Cleanup(){
 }
 
 NetworkHandler::~NetworkHandler(){
+    /* The original removed elements from the list while iterating over it,
+       which crashed the game on exit whenever a client was connected */
     for(SOCKET s : m_subscribers){
         CLOSE_SOCKET(s);
-        m_subscribers.remove(s);
     }
+    m_subscribers.clear();
     CLOSE_SOCKET(m_topSocket);
     #ifdef _WIN32
     WSACleanup();

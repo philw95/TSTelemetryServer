@@ -714,24 +714,21 @@ inline void shutdown()
         }
 }
 
+/* The game calls this before unloading the plugin; all cleanup happens here */
 SCSAPI_VOID scs_telemetry_shutdown()
 {
         shutdown();
 }
 
+/*
+ * No cleanup in DllMain / the library destructor anymore: the original joined the
+ * network thread and called the game's log function from there. During process exit
+ * the thread is already gone and the game's logger may be destroyed, and joining a
+ * thread under the Windows loader lock can deadlock. This crashed the game on exit.
+ */
 #ifdef _WIN32
-BOOL APIENTRY DllMain(HMODULE UNUSED(module), DWORD reason_for_call, LPVOID UNUSED(reserved))
+BOOL APIENTRY DllMain(HMODULE UNUSED(module), DWORD UNUSED(reason_for_call), LPVOID UNUSED(reserved))
 {
-        if (reason_for_call == DLL_PROCESS_DETACH)
-        {
-                shutdown();
-        }
         return true;
-}
-#endif
-#ifdef __linux
-void __attribute__((destructor)) unload()
-{
-        shutdown();
 }
 #endif
