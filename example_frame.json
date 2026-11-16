@@ -1,0 +1,4228 @@
+{
+  "payload": {
+    "gameTime": 627,
+    "job": {
+      "cargo": "Empty Pallets",
+      "cargoDamage": 4.824487154E-315,
+      "cargoId": "empty_palet",
+      "cargoMass": 22073.701171875,
+      "cargoUnitCount": 0,
+      "cargoUnitMass": 668.9000244140625,
+      "deliveryTime": 971,
+      "destinationCity": "Tampere",
+      "destinationCityId": "tampere",
+      "destinationCompany": "Renar Logistik",
+      "destinationCompanyId": "renar",
+      "income": 1205,
+      "isCargoLoaded": true,
+      "isSpecialJob": false,
+      "jobMarket": "quick_job",
+      "plannedDistance": 74,
+      "sourceCity": "Tampere",
+      "sourceCityId": "tampere",
+      "sourceCompany": "Viljo paperitehdas Oy",
+      "sourceCompanyId": "viljo_paper"
+    },
+    "localScale": 3.0,
+    "multiplayerTimeOffset": 0,
+    "paused": true,
+    "restStop": 633,
+    "trailer": [
+      {
+        "cargoDamage": 0.0006866845651529729,
+        "config": {
+          "bodyType": "dryvan",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "single",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": -5.0657806396484375
+          },
+          "id": "scs_box.dry_van.chassis_stwx2esii",
+          "licensePlate": "DEÄ-881",
+          "licensePlateCountry": "Finland",
+          "licensePlateCountryId": "finland",
+          "name": "",
+          "wheelCount": 6
+        },
+        "connected": true,
+        "localAngularAcceleration": {
+          "x": 0.0000016432729808002478,
+          "y": 0.0000043976933739031665,
+          "z": 0.0002502027782611549
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": -0.0009547316585667431,
+          "y": -0.00027936481637880206,
+          "z": 0.00003067790748900734
+        },
+        "localLinearVelocity": {
+          "x": -0.0010884300572797656,
+          "y": -0.000036503693991107866,
+          "z": -0.0002184877812396735
+        },
+        "wear": {
+          "body": 0.008205524645745754,
+          "chassis": 0.010256906040012836,
+          "wheels": 0.0017389579443261027
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": -0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 2.4232027530670166
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.9994518160820007,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.009937462396919727,
+            "velocity": -0.00007323884346988052
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": 0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 2.4232027530670166
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.9439149498939514,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.010524587705731392,
+            "velocity": -0.00006985408253967762
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": -0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 3.738947868347168
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.8882925510406494,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.003827691078186035,
+            "velocity": -0.00007279685814864933
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": 0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 3.738947868347168
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.8327553868293762,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.004600038286298513,
+            "velocity": -0.0000692088869982399
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": -0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 5.994736194610596
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.7772216796875,
+            "steering": -0.0036262907087802887,
+            "substance": 0,
+            "suspensionDeflection": -0.009884605184197426,
+            "velocity": -0.00007112525054253638
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": true,
+              "isSteerable": false,
+              "position": {
+                "x": 0.8199999928474426,
+                "y": 0.5120000243186951,
+                "z": 5.994736194610596
+              },
+              "radius": 0.4977928102016449
+            },
+            "isOnGround": true,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.7216838598251343,
+            "steering": -0.00357956625521183,
+            "substance": 0,
+            "suspensionDeflection": -0.00852853711694479,
+            "velocity": -0.00006754897913197055
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 297.7878112792969,
+            "pitch": 0.9099587798118591,
+            "roll": -0.057605814188718796
+          },
+          "position": {
+            "x": 39080.48695373535,
+            "y": 9.387163162231445,
+            "z": -61154.055267333984
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      },
+      {
+        "cargoDamage": 0.0,
+        "config": {
+          "bodyType": "",
+          "brand": "",
+          "brandId": "",
+          "cargoAccessoryId": "",
+          "chainType": "",
+          "hookPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "id": "",
+          "licensePlate": "",
+          "licensePlateCountry": "",
+          "licensePlateCountryId": "",
+          "name": "",
+          "wheelCount": 0
+        },
+        "connected": false,
+        "localAngularAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localAngularVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearAcceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localLinearVelocity": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "wear": {
+          "body": 0.0,
+          "chassis": 0.0,
+          "wheels": 0.0
+        },
+        "wheels": [
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          },
+          {
+            "config": {
+              "isLiftable": false,
+              "isPowered": false,
+              "isSimulated": false,
+              "isSteerable": false,
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "radius": 0.0
+            },
+            "isOnGround": false,
+            "lift": 0.0,
+            "liftOffset": 0.0,
+            "rotation": 0.0,
+            "steering": 0.0,
+            "substance": 0,
+            "suspensionDeflection": 0.0,
+            "velocity": 0.0
+          }
+        ],
+        "worldPlacement": {
+          "orientation": {
+            "heading": 0.0,
+            "pitch": 0.0,
+            "roll": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    ],
+    "truck": {
+      "adblue": {
+        "amount": 104.6329345703125,
+        "averageConsumption": 0.0,
+        "warning": false
+      },
+      "batteryVoltage": 27.41592788696289,
+      "batteryVoltageWarning": true,
+      "brake": {
+        "airPressure": 124.40340423583984,
+        "airPressureEmergency": false,
+        "airPressureWarning": false,
+        "motor": false,
+        "parking": false,
+        "retarder": 0,
+        "temperature": 29.25457191467285
+      },
+      "cabin": {
+        "angularAcceleration": {
+          "x": 0.00002149324063793756,
+          "y": -0.000011851383533212356,
+          "z": -0.0004832290287595242
+        },
+        "angularVelocity": {
+          "x": 0.0000034166075693065068,
+          "y": 0.0000013266928817756707,
+          "z": 0.00003522067709127441
+        },
+        "offset": {
+          "orientation": {
+            "heading": 0.001960726920515299,
+            "pitch": 0.003524377476423979,
+            "roll": 0.0028550189454108477
+          },
+          "position": {
+            "x": -0.00017979736730922014,
+            "y": 0.0000400543212890625,
+            "z": 0.006936073303222656
+          }
+        }
+      },
+      "config": {
+        "adblueCapacity": 105.0,
+        "adblueWarningFactor": 0.15000000596046448,
+        "airPressureEmergency": 34.79999923706055,
+        "airPressureWarning": 69.5999984741211,
+        "batteryVoltageWarning": 23.760000228881836,
+        "brand": "Scania",
+        "brandId": "scania",
+        "cabinPosition": {
+          "x": 0.0,
+          "y": 1.2947975397109985,
+          "z": -2.2461023330688477
+        },
+        "forwardGearCount": 12,
+        "fuelCapacity": 1290.0,
+        "fuelWarningFactor": 0.15000000596046448,
+        "headPosition": {
+          "x": -0.6832099556922913,
+          "y": 1.4106093645095825,
+          "z": 0.38374221324920654
+        },
+        "hookPosition": {
+          "x": 0.0,
+          "y": 1.0,
+          "z": 1.42624032497406
+        },
+        "id": "vehicle.scania.s_2016",
+        "licensePlate": "CLA-127",
+        "licensePlateCountry": "Finland",
+        "licensePlateCountryId": "finland",
+        "name": "S",
+        "oilPressureWarning": 10.149999618530273,
+        "retarderStepCount": 5,
+        "reverseGearCount": 2,
+        "rpmLimit": 2500.0,
+        "shifterType": "arcade",
+        "waterTemperatureWarning": 105.0,
+        "wheelCount": 4
+      },
+      "cruiseControl": 0.0,
+      "dashboardBacklight": 1.0,
+      "differentialLock": false,
+      "displayedGear": 0,
+      "effective": {
+        "brake": 1.0,
+        "clutch": 0.0,
+        "steering": 0.0,
+        "throttle": 0.0
+      },
+      "electricEnabled": false,
+      "engine": {
+        "enabled": false,
+        "gear": 0,
+        "rpm": 0.0
+      },
+      "fuel": {
+        "amount": 1283.8822021484375,
+        "averageConsumption": 1.4237701892852783,
+        "range": 2607.8857421875,
+        "warning": false
+      },
+      "hazardWarning": false,
+      "headOffset": {
+        "orientation": {
+          "heading": 0.0,
+          "pitch": -9.000003814697266,
+          "roll": 0.0
+        },
+        "position": {
+          "x": 0.0,
+          "y": 0.009999999776482582,
+          "z": 0.029999999329447746
+        }
+      },
+      "input": {
+        "brake": 0.0,
+        "clutch": 0.0,
+        "steering": 0.0,
+        "throttle": 0.0
+      },
+      "leftBlinker": false,
+      "liftAxle": false,
+      "liftAxleIndicator": false,
+      "light": {
+        "auxFront": 0,
+        "auxRoof": 0,
+        "beacon": false,
+        "brake": false,
+        "highBeam": false,
+        "leftBlinker": false,
+        "lowBeam": false,
+        "parking": false,
+        "reverse": false,
+        "rightBlinker": false
+      },
+      "localAngularAcceleration": {
+        "x": 0.000019117966076009907,
+        "y": -0.000011951327905990183,
+        "z": 0.00025844224728643894
+      },
+      "localAngularVelocity": {
+        "x": 0.0003373880172148347,
+        "y": 0.0000022044584966351977,
+        "z": 0.0002999847347382456
+      },
+      "localLinearAcceleration": {
+        "x": 0.00026757721207104623,
+        "y": -0.0001071406586561352,
+        "z": -0.00011675045971060172
+      },
+      "localLinearVelocity": {
+        "x": 0.00035084644332528114,
+        "y": -0.000009799305189517327,
+        "z": -0.0006589231197722256
+      },
+      "navigation": {
+        "distance": 69695.7265625,
+        "speed_limit": 13.88888931274414,
+        "time": 4010.602783203125
+      },
+      "odometer": 8.926141738891602,
+      "oil": {
+        "pressure": 0.0,
+        "pressureWarning": true,
+        "temperature": 29.045499801635742
+      },
+      "rightBlinker": false,
+      "speed": 0.01801942102611065,
+      "trailerLiftAxle": false,
+      "trailerLiftAxleIndicator": false,
+      "waterTemperature": 29.044841766357422,
+      "waterTemperatureWarning": false,
+      "wear": {
+        "cabin": 0.01461796648800373,
+        "chassis": 0.018272459506988525,
+        "engine": 0.000017600077626411803,
+        "transmission": 0.000017600077626411803,
+        "wheels": 0.0029603750444948673
+      },
+      "wheels": [
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": true,
+            "isSteerable": false,
+            "position": {
+              "x": -1.0449999570846558,
+              "y": 0.5,
+              "z": -1.6399999856948853
+            },
+            "radius": 0.5059999823570251
+          },
+          "isOnGround": true,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0005455188802443445,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0024184465873986483,
+          "velocity": 0.0000589713963563554
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": true,
+            "isSteerable": false,
+            "position": {
+              "x": 1.0449999570846558,
+              "y": 0.5,
+              "z": -1.6399999856948853
+            },
+            "radius": 0.5059999823570251
+          },
+          "isOnGround": true,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.9451994895935059,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0023766756057739258,
+          "velocity": 0.00009580470941727981
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": true,
+            "isSimulated": true,
+            "isSteerable": false,
+            "position": {
+              "x": -0.9300000071525574,
+              "y": 0.5,
+              "z": 2.094278573989868
+            },
+            "radius": 0.5059999823570251
+          },
+          "isOnGround": true,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.8894826173782349,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": -0.005276449024677277,
+          "velocity": 0.0000642590457573533
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": true,
+            "isSimulated": true,
+            "isSteerable": false,
+            "position": {
+              "x": 0.9300000071525574,
+              "y": 0.5,
+              "z": 2.094278573989868
+            },
+            "radius": 0.5059999823570251
+          },
+          "isOnGround": true,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.8339768052101135,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": -0.003921034745872021,
+          "velocity": 0.00007815133722033352
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        },
+        {
+          "config": {
+            "isLiftable": false,
+            "isPowered": false,
+            "isSimulated": false,
+            "isSteerable": false,
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "radius": 0.0
+          },
+          "isOnGround": false,
+          "lift": 0.0,
+          "liftOffset": 0.0,
+          "rotation": 0.0,
+          "steering": 0.0,
+          "substance": 0,
+          "suspensionDeflection": 0.0,
+          "velocity": 0.0
+        }
+      ],
+      "wipers": false,
+      "worldPlacement": {
+        "orientation": {
+          "heading": 301.41046142578125,
+          "pitch": 0.631901741027832,
+          "roll": -0.08783622831106186
+        },
+        "position": {
+          "x": 39086.18312072754,
+          "y": 9.524263381958008,
+          "z": -61157.16081237793
+        }
+      }
+    }
+  },
+  "payloadType": "frame"
+}
