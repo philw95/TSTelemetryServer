@@ -47,4 +47,11 @@ struct TelemetryJob{
         scs_double_t cargoDamage = scs_double_t(0.0);
 };
 
+/* Live values of the active bus job (SDK 1.17). The job itself (stages, stops,
+   passengers, income) is stored in configs["bus_job"]. */
+struct TelemetryBusJob{
+        /* Average passenger satisfaction, 0.0 when no bus job is active */
+        scs_float_t averageSatisfaction = scs_float_t(0.0);
+};
+
 #endif

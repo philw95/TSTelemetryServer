@@ -32,27 +32,61 @@ neben die `eurotrucks2.exe` kopiert hat, kann sie mit dieser DLL wieder entferne
 
 ## Neu gegenüber dem Original
 
-- **SCS SDK 1.16** (ETS2 Telemetrie 1.21 / ATS 1.08, Spielversion 1.61)
+- **SCS SDK 1.17** (ETS2 Telemetrie 1.22 / ATS 1.08, Spielversion 1.62)
 - **`mandatoryBreak`**: Zeit bis zur nächsten Pflichtpause in Spielminuten (neuer SDK-Kanal)
 - **`configs`**: alle Konfigurationen ohne eigene Struktur, mit allen Attributen, z. B.
   - `configs.car_job`: Fahrzeugüberführungen (Ziel, Firma, Einnahme, Kundenwünsche, …)
-  - `configs.bus_job`: Bus-Aufträge der Coaches-Erweiterung. SCS hat die Attribute noch
-    nicht dokumentiert; sie erscheinen hier ungefiltert, sobald das Spiel sie liefert.
+  - `configs.bus_job`: Bus-Aufträge der Coaches-Erweiterung mit allen Etappen
+    (siehe [Bus-Aufträge](#bus-aufträge))
   - Leere Konfiguration (Auftrag beendet) entfernt den Eintrag wieder.
+- **`busJob.averageSatisfaction`**: aktuelle Zufriedenheit der Fahrgäste
 - **`extra`**: frei wählbare Zusatzkanäle aus `TSTelemetryServer_channels.txt`
   (siehe unten), z. B. um undokumentierte Bus-Kanäle zu testen
 - **Gameplay-Events** übertragen jetzt auch Vektor-Attribute; neue Events wie
-  `car_job.delivered` (mit `vehicle.damage`) und alle Bus-Events kommen ungefiltert an
+  `car_job.delivered` (mit `vehicle.damage`), `bus_job.completed` und `bus_job.cancelled`
+  kommen ungefiltert an
 - **Fehlerbehebungen**
   - MinGW-Build: doppelte Definition von `ssize_t`
   - Anhänger-Kanalnamen zeigten bei der Registrierung auf bereits freigegebenen Speicher
 - **nlohmann/json** wird beim Build automatisch geladen, kein Submodul nötig
 - **GitHub Actions** bauen DLL und .so bei jedem Push und veröffentlichen sie bei Tags `v*`
 
-## Zusatzkanäle und Bus-Daten finden
+## Bus-Aufträge
 
-Das SDK 1.16 kündigt Bus-Kanäle an, dokumentiert sie aber nicht. Einen Kanal für den
-Türstatus gibt es in den Headern nicht. Ob das Spiel einen anbietet, lässt sich so prüfen:
+Bus-Daten gibt es nur in ETS2, laut SDK ab Spielversion 1.61. Solange ein Auftrag aktiv
+ist, enthält jeder Frame `configs.bus_job`:
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `bus.stages.count` | Anzahl der Etappen |
+| `bus.stages.current` | aktuelle Etappe, ab 0 gezählt |
+| `bus_job.market` | `quick_job`, `company_job` oder `tourist_job` (ab 1.62) |
+| `income` | erwartete Einnahme ohne Abzüge (ab 1.62) |
+| `planned_distance.km` | geplante Strecke (ab 1.62) |
+| `source_stop.type[n]`, `.id[n]`, `.name[n]` | Starthaltestelle der Etappe `n` |
+| `destination_stop.type[n]`, `.id[n]`, `.name[n]` | Zielhaltestelle der Etappe `n` |
+| `source_stop.departure_time.planned[n]`, `.actual[n]` | Abfahrt geplant / tatsächlich |
+| `destination_stop.arrival_time.planned[n]`, `.actual[n]` | Ankunft geplant / tatsächlich |
+| `source_stop.entering_passengers.planned[n]` | geplante Einsteiger |
+| `destination_stop.leaving_passengers.planned[n]` | geplante Aussteiger |
+
+Zeiten sind absolute Spielzeit in Minuten wie `gameTime`; die Restzeit ist also
+`planned - gameTime`. Die `actual`-Werte erscheinen erst nach Abfahrt bzw. Ankunft.
+
+`busJob.averageSatisfaction` ist die aktuelle Zufriedenheit der Fahrgäste. Ohne aktiven
+Bus-Auftrag steht dort `0`; ob ein Auftrag läuft, zeigt das Vorhandensein von
+`configs.bus_job`.
+
+Am Ende kommt eines dieser Gameplay-Events:
+
+- `bus_job.completed` mit `revenue`, `earned.xp`, `passenger.satisfaction` (0 bis 1),
+  `distance.km` und `delivery.time`
+- `bus_job.cancelled` mit `cancel.penalty`
+
+## Zusatzkanäle finden
+
+Einen Kanal für den Türstatus gibt es auch in den Headern des SDK 1.17 nicht. Ob das Spiel
+einen anbietet, lässt sich so prüfen:
 
 ```bash
 tools/find_channel_names.sh ".../Euro Truck Simulator 2/bin/win_x64/eurotrucks2.exe" \

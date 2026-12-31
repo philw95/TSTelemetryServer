@@ -49,6 +49,7 @@ struct TelemetryFrame{
         TelemetryTruck truck = {};
         TelemetryTrailer trailer[MAX_TRAILERS] = {};
         TelemetryJob job = {};
+        TelemetryBusJob busJob = {};
         /* All configurations not handled above, keyed by configuration id
            (e.g. "bus_job", "car_job"). Attribute names with an index are
            stored as "name[index]". */

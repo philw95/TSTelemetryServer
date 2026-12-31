@@ -12,7 +12,7 @@
 #   TSTelemetryServer: extra channel 'xyz' not found
 #
 # tools/find_channel_names.sh creates a list of candidate names from the game
-# executable, e.g. to discover undocumented bus channels (doors, stops, ...).
+# executable, e.g. to discover undocumented bus channels (doors, ...).
 
 # Examples (documented channels that are already part of the normal frame):
 # truck.wipers

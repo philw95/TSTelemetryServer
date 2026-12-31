@@ -274,6 +274,15 @@ SCSAPI_VOID channel_wrapper(scs_string_t name, scs_u32_t index, const scs_value_
         frameChanged = true;
 }
 
+/* Callback for float channels that only exist at times (e.g. during a bus job).
+   Must be registered with SCS_TELEMETRY_CHANNEL_FLAG_no_value: the game then
+   passes a null value when the channel disappears and the target is reset. */
+SCSAPI_VOID optional_float_channel_callback(scs_string_t UNUSED(name), scs_u32_t UNUSED(index), const scs_value_t *value, scs_context_t context)
+{
+        *static_cast<scs_float_t *>(context) = value ? value->value_float.value : scs_float_t(0.0);
+        frameChanged = true;
+}
+
 /* The handling of the trailer indexes in channel names is ugly.
    The name is kept in channelNameStorage, the original returned a pointer
    into a destroyed temporary. */
@@ -635,6 +644,10 @@ SCSAPI_VOID register_channels(scs_telemetry_register_for_channel_t registerChann
         /* Job channels */
         REGISTER_CHANNEL(SCS_TELEMETRY_JOB_CHANNEL_cargo_damage, SCS_U32_NIL, SCS_VALUE_TYPE_float,
                          &telemetryData.job.cargoDamage);
+        /* SDK 1.17 (ETS2 1.61+); registration fails silently on older games and ATS */
+        registerChannel(SCS_TELEMETRY_BUS_JOB_CHANNEL_average_satisfaction, SCS_U32_NIL, SCS_VALUE_TYPE_float,
+                        SCS_TELEMETRY_CHANNEL_FLAG_no_value, optional_float_channel_callback,
+                        &telemetryData.busJob.averageSatisfaction);
 }
 
 SCSAPI_RESULT scs_telemetry_init(const scs_u32_t version, const scs_telemetry_init_params_t *const params)

@@ -125,12 +125,13 @@ NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryJob,cargo,cargoId,cargoUnitCount,
                                    sourceCompany,sourceCompanyId,
                                    jobMarket,isCargoLoaded,isSpecialJob,
                                    cargoDamage)
+NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryBusJob,averageSatisfaction)
 
 /* Frame and gameplay events */
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(TelemetryFrame,gameTime,localScale,
                                    multiplayerTimeOffset,restStop,
                                    mandatoryBreak,paused,truck,
-                                   trailer,job,configs,extra)
+                                   trailer,job,busJob,configs,extra)
 
 /* Gameplay events are ugly */
 void to_json(nlohmann::json& j, const TelemetryGameplayEvent& gameplayEvent){
